@@ -17,10 +17,14 @@ A small end-to-end data engineering project that loads two source-system CSV ext
 python -m venv .venv
 # Windows PowerShell: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-python pipeline.py --customers data/customers.csv --orders data/orders.csv --db data/warehouse.db
+python pipeline.py --customers data/python_customers.csv --orders data/python_orders.csv --db data/warehouse.db
 pytest -q
 sqlite3 data/warehouse.db < analytics.sql
 ```
+
+The Python demo uses `data/python_customers.csv` and `data/python_orders.csv`. The original `data/customers.csv` / `data/orders.csv` serve the separate cross-database SQLAlchemy smoke test and have a different schema.
+
+For incremental updates, run `python incremental_load.py --customers data/python_customers.csv --orders data/python_orders.csv --db data/warehouse.db` after the initial build. See [INCREMENTAL_LOADING.md](INCREMENTAL_LOADING.md).
 
 ## Output model
 - `dim_customers`: one row per source customer
