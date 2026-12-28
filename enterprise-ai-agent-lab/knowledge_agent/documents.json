@@ -1,0 +1,10 @@
+[
+ {"id":"QA-01","title":"Quality hold workflow","role":"all","text":"If a batch fails a quality check, place it on quality hold. Record the lot identifier and reason in the quality system. Only a quality manager may release the hold after review."},
+ {"id":"QA-02","title":"Temperature excursion","role":"all","text":"Report a temperature excursion to the quality team. Capture the measured temperature, duration, lot identifier and instrument. Quarantine affected inventory pending review."},
+ {"id":"OPS-01","title":"Inventory lot traceability","role":"all","text":"Track each inventory lot using its lot identifier, manufacturing date, storage location and expiry date. Use first-expiry-first-out selection for approved available stock."},
+ {"id":"OPS-02","title":"Supplier document intake","role":"all","text":"For each supplier certificate of analysis, verify the supplier name, material code, lot number and document date. Flag missing fields for manual procurement review."},
+ {"id":"IT-01","title":"AI source approval","role":"all","text":"AI assistants may use only approved enterprise knowledge sources. Record source identifiers with answers. Escalate unsupported questions and avoid accessing confidential information."},
+ {"id":"IT-02","title":"User acceptance testing","role":"all","text":"Document user acceptance test cases, expected outcomes, observed results and defects. Obtain business owner sign-off before production deployment."},
+ {"id":"FIN-01","title":"Finance reconciliation","role":"finance","text":"Finance analysts compare invoice identifiers and cent-denominated amounts against ledger entries. Document differences in a reconciliation queue; finance approval is required before adjustments."},
+ {"id":"FIN-02","title":"Budget approval","role":"finance","text":"Budget approvals require a cost center owner to review proposed spend, budget category and estimated impact. Record approval before proceeding."}
+]
