@@ -1,0 +1,23 @@
+test_http_health (test_integration.IntegrationTests.test_http_health) ... 127.0.0.1 - - [28/Dec/2026 03:13:33] "GET /health HTTP/1.1" 200 -
+ok
+test_http_knowledge (test_integration.IntegrationTests.test_http_knowledge) ... 127.0.0.1 - - [28/Dec/2026 03:13:33] "POST /knowledge HTTP/1.1" 200 -
+ok
+test_http_metrics (test_integration.IntegrationTests.test_http_metrics) ... 127.0.0.1 - - [28/Dec/2026 03:13:33] "GET /metrics HTTP/1.1" 200 -
+ok
+test_http_workflow (test_integration.IntegrationTests.test_http_workflow) ... 127.0.0.1 - - [28/Dec/2026 03:13:33] "POST /workflow HTTP/1.1" 200 -
+ok
+test_invalid_request (test_integration.IntegrationTests.test_invalid_request) ... 127.0.0.1 - - [28/Dec/2026 03:13:33] "POST /workflow HTTP/1.1" 400 -
+ok
+test_no_writes (test_integration.IntegrationTests.test_no_writes) ... ok
+test_unknown_role (test_integration.IntegrationTests.test_unknown_role) ... 127.0.0.1 - - [28/Dec/2026 03:13:33] "POST /workflow HTTP/1.1" 200 -
+ok
+test_access (test_lab.Tests.test_access) ... ok
+test_inventory (test_lab.Tests.test_inventory) ... ok
+test_uat (test_lab.Tests.test_uat) ... ok
+test_values (test_lab.Tests.test_values) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.556s
+
+OK
+{'cases': 18, 'passed': 18, 'failed': 0}
