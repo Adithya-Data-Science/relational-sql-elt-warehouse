@@ -1,0 +1,2 @@
+# Enterprise AI Knowledge Assistant
+An extractive, local retrieval agent over approved synthetic operating procedures. TF-IDF similarity selects relevant permitted documents, returns the original text and source ID, and abstains below the threshold. Finance-only documents are excluded for operations roles before indexing. This is not LLM-generated RAG or production access control. Run from the parent folder with python app.py or python uat.py. Source: documents.json, agent.py; test evidence: ../results/uat_cases.csv.
