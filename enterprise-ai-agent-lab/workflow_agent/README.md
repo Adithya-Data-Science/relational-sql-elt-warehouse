@@ -1,0 +1,2 @@
+# Enterprise Business Workflow Automation Agent
+Deterministic tool routing over an approved synthetic inventory file. Supports lot lookup, held-lot review and inventory totals. Write requests are blocked; no changes, releases, emails or orders are executed. Roles demonstrate policy only, not actual authentication. Run from the parent folder with python app.py or python uat.py. Source: data.csv and agent.py; test evidence: ../results/uat_cases.csv.
