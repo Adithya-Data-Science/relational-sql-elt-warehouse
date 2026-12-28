@@ -1,0 +1,11 @@
+{
+  "incoming_rows": 64,
+  "accepted_rows": 54,
+  "quarantined_rows": 10,
+  "clean_entities": 61,
+  "inserted": 1,
+  "updated": 3,
+  "unchanged": 50,
+  "finance_exceptions": 1,
+  "net_variance_cents": 500
+}
