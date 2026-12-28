@@ -22,12 +22,13 @@ Python 3.10+ with pip. From this folder:
 
 ```bash
 python -m pip install -r requirements.txt
+python generate_pilot.py
 python -m unittest discover -s tests -v
 python uat.py
 python app.py
 ```
 
-Open http://127.0.0.1:8000. Health endpoint: /health. The local HTTP service presents a knowledge assistant, workflow agent and business-value dashboard. The local demo is read-only, does not call external systems, and sends no data to external model APIs.
+Open http://127.0.0.1:8000. Health endpoint: /health. The local HTTP service presents a knowledge assistant over 20 approved synthetic procedures, a read-only workflow agent over 120 inventory rows and a separate quality review table, and an interactive business-value dashboard with week and department filters. Each named component links to its own implementation, data and documentation; all run within the shared app. The local demo is read-only, does not call external systems, and sends no data to external model APIs.
 
 - [Enterprise knowledge assistant](knowledge_agent/README.md): ML-based TF-IDF retrieval with source IDs, role-filtered document set and abstention. Extractive answers, not a generative LLM.
 - [Business workflow automation agent](workflow_agent/README.md): deterministic tool routing over an approved fictional inventory snapshot loaded into query-only SQLite.
@@ -36,7 +37,7 @@ Open http://127.0.0.1:8000. Health endpoint: /health. The local HTTP service pre
 
 ## Results
 
-18/18 scripted UAT scenarios pass; 11 automated tests check access, SQL read-only enforcement, tool output, HTTP deployment, value metrics and the UAT suite. Fictional telemetry represents 12 sessions, 8 active users (of 12 eligible), 83.33% completion, 66.67% adoption, 52 net minutes saved, and 4.08/5 feedback. These are computed from synthetic pilot events; they do not establish actual user adoption or time savings. See results/ for full output.
+25/25 scripted UAT scenarios pass; 14 automated tests check access, SQL read-only enforcement, tool output, HTTP deployment, value metrics and the UAT suite. Fictional telemetry represents 600 sessions across eight weeks, 53 active users (of 60 eligible), 85.67% completion, 88.33% adoption, 3,107 net minutes saved, and 3.74/5 feedback. These are computed from synthetic pilot events; they do not establish actual user adoption or time savings. See [UAT evidence](results/uat_cases.csv), [automated test output](results/test_run.txt), and [calculated pilot metrics](results/adoption_metrics.json). The data generator uses a fixed seed; all expanded CSV inputs are also committed. See [data dictionary and reconciliation rules](DATA_DICTIONARY.md).
 
 ## Limitations
 
