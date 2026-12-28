@@ -1,0 +1,2 @@
+# AI Agent Adoption and Business Value Dashboard
+Computes completion rate, active users, adoption among eligible users, net time saved (including unsuccessful attempts), feedback and department session counts from fictional pilot telemetry. Run python adoption_dashboard/metrics.py from parent folder or open parent app.py local web interface. Metrics are simulated, not observed Corbion results. Source: events.csv and metrics.py; output: ../results/adoption_metrics.json.
