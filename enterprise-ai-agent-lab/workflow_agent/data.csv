@@ -1,0 +1,6 @@
+lot_id,material,stock_units,status,expiry_date
+LOT-100,Preservation blend A,120,AVAILABLE,2027-04-30
+LOT-101,Preservation blend B,80,HOLD,2027-05-15
+LOT-102,Fermentation input C,45,AVAILABLE,2027-07-15
+LOT-103,Preservation blend A,12,HOLD,2027-06-30
+LOT-104,Fermentation input D,180,AVAILABLE,2027-08-10
