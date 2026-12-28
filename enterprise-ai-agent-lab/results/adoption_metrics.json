@@ -1,0 +1,13 @@
+{
+  "sessions": 12,
+  "active_users": 8,
+  "completion_rate_pct": 83.33,
+  "adoption_rate_pct": 66.67,
+  "net_minutes_saved": 52,
+  "mean_feedback": 4.08,
+  "department_sessions": {
+    "Finance": 3,
+    "Operations": 5,
+    "Quality": 4
+  }
+}
