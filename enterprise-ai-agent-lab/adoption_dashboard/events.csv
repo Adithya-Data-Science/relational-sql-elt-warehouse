@@ -1,0 +1,13 @@
+user_id,department,task,completed,baseline_minutes,actual_minutes,feedback
+U01,Operations,knowledge,1,7,2,5
+U02,Operations,inventory,1,8,3,4
+U03,Quality,knowledge,1,10,3,5
+U01,Operations,inventory,1,8,2,5
+U04,Quality,knowledge,0,7,7,2
+U05,Finance,knowledge,1,9,3,4
+U02,Operations,inventory,1,8,3,4
+U06,Quality,knowledge,1,6,2,5
+U05,Finance,knowledge,1,10,4,4
+U07,Operations,inventory,0,9,10,2
+U03,Quality,knowledge,1,8,3,5
+U08,Finance,knowledge,1,7,3,4
