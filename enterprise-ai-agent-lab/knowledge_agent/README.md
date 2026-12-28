@@ -22,7 +22,7 @@ The retrieval module uses scikit-learn TF-IDF with unigrams and bigrams, cosine 
 
 ## Data and policy
 
-[documents.json](documents.json) contains eight fictional procedures with identifiers, titles, text and a permitted-role field. Operations can retrieve six common documents; finance can also retrieve two finance-only documents. Unknown roles are denied. The selected role is illustrative, not trusted authentication. No real business or client data is included.
+[documents.json](documents.json) contains 20 fictional procedures with identifiers, titles, text and a permitted-role field. Operations can retrieve 16 common documents; finance can also retrieve four finance-only documents. Unknown roles are denied. The selected role is illustrative, not trusted authentication. No real business or client data is included.
 
 ## Run from start to finish
 
@@ -57,4 +57,4 @@ View the [full UAT case results](../results/uat_cases.csv) and [acceptance summa
 
 ## Limitations and production next steps
 
-This is a small retrieval prototype; lexical similarity can miss paraphrases or return the wrong permitted source. A real deployment would require authenticated roles, approved enterprise connectors, credential management, source versioning, security review, larger independent evaluation and user acceptance sign-off. A language model could be added for grounded synthesis after those controls are established. The current implementation is explicitly extractive, not generative RAG.
+This is a limited 20-document retrieval prototype; lexical similarity can miss paraphrases or return the wrong permitted source. A real deployment would require authenticated roles, approved enterprise connectors, credential management, source versioning, security review, larger independent evaluation and user acceptance sign-off. A language model could be added for grounded synthesis after those controls are established. The current implementation is explicitly extractive, not generative RAG.
