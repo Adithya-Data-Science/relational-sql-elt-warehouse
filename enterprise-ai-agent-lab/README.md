@@ -1,6 +1,8 @@
 # Enterprise AI Agent Lab
 
-AI-assisted portfolio prototype for enterprise AI enablement, using fictional ingredients-manufacturing workflows and approved synthetic data. No proprietary Corbion data or actual employee usage is included.
+One integrated AI-assisted portfolio prototype for enterprise AI enablement, using fictional ingredients-manufacturing workflows and approved synthetic data. No proprietary Corbion data or actual employee usage is included.
+
+The three folders below are components of this one application, not independent projects.
 
 ## Stakeholder requirements and design
 
@@ -28,13 +30,13 @@ python app.py
 Open http://127.0.0.1:8000. Health endpoint: /health. The local HTTP service presents a knowledge assistant, workflow agent and business-value dashboard. The local demo is read-only, does not call external systems, and sends no data to external model APIs.
 
 - [Enterprise knowledge assistant](knowledge_agent/README.md): ML-based TF-IDF retrieval with source IDs, role-filtered document set and abstention. Extractive answers, not a generative LLM.
-- [Business workflow automation agent](workflow_agent/README.md): deterministic tool routing over approved fictional inventory.
+- [Business workflow automation agent](workflow_agent/README.md): deterministic tool routing over an approved fictional inventory snapshot loaded into query-only SQLite.
 - [Adoption and value dashboard](adoption_dashboard/README.md): simulated pilot telemetry and reconciled usage metrics.
 - [Deployment and UAT guide](DEPLOYMENT.md): runbook, stakeholder test cases and production gates.
 
 ## Results
 
-18/18 scripted UAT scenarios pass; four automated tests check access, tool output and value metrics, as well as the UAT suite. Fictional telemetry represents 12 sessions, 8 active users (of 12 eligible), 83.33% completion, 66.67% adoption, 52 net minutes saved, and 4.08/5 feedback. These are computed from synthetic pilot events; they do not establish actual user adoption or time savings. See results/ for full output.
+18/18 scripted UAT scenarios pass; 11 automated tests check access, SQL read-only enforcement, tool output, HTTP deployment, value metrics and the UAT suite. Fictional telemetry represents 12 sessions, 8 active users (of 12 eligible), 83.33% completion, 66.67% adoption, 52 net minutes saved, and 4.08/5 feedback. These are computed from synthetic pilot events; they do not establish actual user adoption or time savings. See results/ for full output.
 
 ## Limitations
 
