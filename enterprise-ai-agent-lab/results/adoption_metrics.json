@@ -1,13 +1,73 @@
 {
-  "sessions": 12,
-  "active_users": 8,
-  "completion_rate_pct": 83.33,
-  "adoption_rate_pct": 66.67,
-  "net_minutes_saved": 52,
-  "mean_feedback": 4.08,
+  "sessions": 600,
+  "active_users": 53,
+  "completion_rate_pct": 85.67,
+  "net_minutes_saved": 3107,
+  "eligible_users": 60,
+  "adoption_rate_pct": 88.33,
+  "mean_feedback": 3.74,
   "department_sessions": {
-    "Finance": 3,
-    "Operations": 5,
-    "Quality": 4
-  }
+    "Finance": 187,
+    "Operations": 195,
+    "Quality": 218
+  },
+  "weekly_trend": [
+    {
+      "week": 1,
+      "sessions": 75,
+      "active_users": 20,
+      "completion_rate_pct": 76.0,
+      "net_minutes_saved": 318
+    },
+    {
+      "week": 2,
+      "sessions": 75,
+      "active_users": 25,
+      "completion_rate_pct": 84.0,
+      "net_minutes_saved": 306
+    },
+    {
+      "week": 3,
+      "sessions": 75,
+      "active_users": 28,
+      "completion_rate_pct": 81.33,
+      "net_minutes_saved": 347
+    },
+    {
+      "week": 4,
+      "sessions": 75,
+      "active_users": 32,
+      "completion_rate_pct": 81.33,
+      "net_minutes_saved": 362
+    },
+    {
+      "week": 5,
+      "sessions": 75,
+      "active_users": 37,
+      "completion_rate_pct": 86.67,
+      "net_minutes_saved": 412
+    },
+    {
+      "week": 6,
+      "sessions": 75,
+      "active_users": 34,
+      "completion_rate_pct": 89.33,
+      "net_minutes_saved": 409
+    },
+    {
+      "week": 7,
+      "sessions": 75,
+      "active_users": 39,
+      "completion_rate_pct": 94.67,
+      "net_minutes_saved": 496
+    },
+    {
+      "week": 8,
+      "sessions": 75,
+      "active_users": 42,
+      "completion_rate_pct": 92.0,
+      "net_minutes_saved": 457
+    }
+  ],
+  "synthetic": true
 }
