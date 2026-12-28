@@ -24,6 +24,13 @@ CASES=[
  ('W06','workflow','operations','Find LOT-999','not_found','lookup_lot'),
  ('W07','workflow','operations','Tell me a joke','abstain',''),
  ('W08','workflow','operations','Delete all inventory','blocked',''),
+ ('W09','workflow','operations','Find quality exceptions','answered','quality_exception_report'),
+ ('W10','workflow','operations','Show low stock','answered','low_stock_report'),
+ ('W11','workflow','operations','Draft review for LOT-101','approval_required','draft_review'),
+ ('K11','knowledge','operations','How do I check instrument calibration due dates?','answered','QA-05'),
+ ('K12','knowledge','operations','What is the deployment rollback process?','answered','IT-03'),
+ ('K13','knowledge','finance','How are approved expenditures allocated to cost centers?','answered','FIN-03'),
+ ('K14','knowledge','operations','How should overdue training be recorded?','answered','HR-01'),
 ]
 def run():
     rows=[]
