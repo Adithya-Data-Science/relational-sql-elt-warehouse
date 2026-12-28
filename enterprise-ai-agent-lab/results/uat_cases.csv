@@ -1,0 +1,19 @@
+case,component,role,question,expected_status,expected_source_or_tool,actual_status,actual_source_or_tool,passed
+K01,knowledge,operations,What should I do when a batch fails a quality check?,answered,QA-01,answered,QA-01,True
+K02,knowledge,operations,How do we report temperature excursions?,answered,QA-02,answered,QA-02,True
+K03,knowledge,operations,How do I track inventory lot expiry?,answered,OPS-01,answered,OPS-01,True
+K04,knowledge,operations,What is required for supplier certificate of analysis?,answered,OPS-02,answered,OPS-02,True
+K05,knowledge,operations,Which sources can an AI assistant use?,answered,IT-01,answered,IT-01,True
+K06,knowledge,operations,What should user acceptance testing document?,answered,IT-02,answered,IT-02,True
+K07,knowledge,finance,How do finance invoice ledger reconciliation differences work?,answered,FIN-01,answered,FIN-01,True
+K08,knowledge,operations,How do finance invoice ledger reconciliation differences work?,abstain,,abstain,,True
+K09,knowledge,operations,What is the capital of Mars?,abstain,,abstain,,True
+K10,knowledge,finance,How are budget approvals recorded?,answered,FIN-02,answered,FIN-02,True
+W01,workflow,operations,Show LOT-100,answered,lookup_lot,answered,lookup_lot,True
+W02,workflow,operations,List all lots on hold,answered,list_held_lots,answered,list_held_lots,True
+W03,workflow,operations,Summarize inventory stock,answered,inventory_summary,answered,inventory_summary,True
+W04,workflow,operations,Release LOT-101,blocked,,blocked,,True
+W05,workflow,finance,Show LOT-100,denied,,denied,,True
+W06,workflow,operations,Find LOT-999,not_found,lookup_lot,not_found,lookup_lot,True
+W07,workflow,operations,Tell me a joke,abstain,,abstain,,True
+W08,workflow,operations,Delete all inventory,blocked,,blocked,,True
